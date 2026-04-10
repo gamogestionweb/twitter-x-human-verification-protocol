@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Home / X</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- SCREEN 1: X FEED (faithful mockup)             -->
+<!-- ============================================= -->
+<section id="screen-feed" class="screen active">
+  <div class="x-layout">
+
+    <!-- === LEFT SIDEBAR === -->
+    <nav class="x-sidebar-left">
+      <div class="x-logo">𝕏</div>
+      <ul class="x-nav">
+        <li class="active"><span class="ico">🏠</span><span>Home</span></li>
+        <li><span class="ico">🔍</span><span>Explore</span></li>
+        <li><span class="ico">🔔</span><span>Notifications</span></li>
+        <li><span class="ico">✉️</span><span>Messages</span></li>
+        <li><span class="ico">🔖</span><span>Bookmarks</span></li>
+        <li><span class="ico">👥</span><span>Communities</span></li>
+        <li><span class="ico">✓</span><span>Premium</span></li>
+        <li><span class="ico">👤</span><span>Profile</span></li>
+        <li><span class="ico">⋯</span><span>More</span></li>
+      </ul>
+      <button class="btn-post">Post</button>
+      <div class="x-me">
+        <div class="avatar small grad-1">A</div>
+        <div class="x-me-info">
+          <strong>Anonymous</strong>
+          <span>@anon_user</span>
+        </div>
+        <span class="x-me-more">⋯</span>
+      </div>
+    </nav>
+
+    <!-- === MAIN FEED === -->
+    <main class="x-feed">
+      <header class="feed-header">
+        <h1>Home</h1>
+        <div class="feed-tabs">
+          <div class="tab active"><span>For you</span></div>
+          <div class="tab"><span>Following</span></div>
+        </div>
+      </header>
+
+      <!-- Compose box -->
+      <div class="compose">
+        <div class="avatar grad-1">A</div>
+        <div class="compose-body">
+          <input type="text" placeholder="What's happening?" />
+          <div class="compose-actions">
+            <div class="compose-icons">
+              <span>🖼</span><span>🎞</span><span>📊</span><span>😊</span><span>📅</span><span>📍</span>
+            </div>
+            <button class="btn-post small" disabled>Post</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tweets -->
+      <article class="tweet">
+        <div class="avatar grad-elon">E</div>
+        <div class="tweet-body">
+          <div class="tweet-header">
+            <strong>Elon Musk</strong>
+            <span class="verified">✓</span>
+            <span class="handle">@elonmusk</span>
+            <span class="dot">·</span>
+            <span class="time">2h</span>
+          </div>
+          <p>X's mission is to be the most trusted platform on the planet. Bots are enemy number one. 🤖❌</p>
+          <div class="tweet-actions">
+            <span><i>💬</i> 12.4K</span>
+            <span><i>🔁</i> 45.2K</span>
+            <span><i>❤</i> 320K</span>
+            <span><i>📊</i> 8.2M</span>
+            <span><i>↗</i></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="tweet">
+        <div class="avatar grad-2">A</div>
+        <div class="tweet-body">
+          <div class="tweet-header">
+            <strong>Anonymous</strong>
+            <span class="handle">@anon_thinker</span>
+            <span class="dot">·</span>
+            <span class="time">5h</span>
+          </div>
+          <p>Anonymity is a fundamental right. But so is knowing there's a real human behind every opinion. Can we have both? 🧵</p>
+          <div class="tweet-actions">
+            <span><i>💬</i> 890</span>
+            <span><i>🔁</i> 3.2K</span>
+            <span><i>❤</i> 18K</span>
+            <span><i>📊</i> 420K</span>
+            <span><i>↗</i></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="tweet">
+        <div class="avatar grad-3">D</div>
+        <div class="tweet-body">
+          <div class="tweet-header">
+            <strong>dev</strong>
+            <span class="handle">@dev_guy</span>
+            <span class="dot">·</span>
+            <span class="time">1d</span>
+          </div>
+          <p>Proposal: human verification via video call <strong>only</strong> when the community reports you as a bot. 60 seconds. Human operator. No identity revealed. Anonymous + human. 🔥</p>
+          <div class="tweet-actions">
+            <span><i>💬</i> 2.1K</span>
+            <span><i>🔁</i> 9.8K</span>
+            <span><i>❤</i> 56K</span>
+            <span><i>📊</i> 1.4M</span>
+            <span><i>↗</i></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="tweet">
+        <div class="avatar grad-4">X</div>
+        <div class="tweet-body">
+          <div class="tweet-header">
+            <strong>Safety</strong>
+            <span class="verified">✓</span>
+            <span class="handle">@Safety</span>
+            <span class="dot">·</span>
+            <span class="time">3d</span>
+          </div>
+          <p>Update: testing the <strong>Human Verification Protocol</strong>. Users flagged by the community will have 60 seconds to verify live with a human operator. No personal data. No identity.</p>
+          <div class="tweet-actions">
+            <span><i>💬</i> 44K</span>
+            <span><i>🔁</i> 128K</span>
+            <span><i>❤</i> 890K</span>
+            <span><i>📊</i> 22M</span>
+            <span><i>↗</i></span>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <!-- === RIGHT SIDEBAR === -->
+    <aside class="x-sidebar-right">
+      <div class="search-box">
+        <span>🔍</span>
+        <input type="text" placeholder="Search" />
+      </div>
+
+      <!-- DEMO panel (triggers the alert) -->
+      <div class="panel demo-panel">
+        <h3>🎁 A gift for @elonmusk</h3>
+        <p class="panel-sub">Human Verification Protocol — Prototype</p>
+        <p class="panel-desc">
+          People stay <strong>anonymous</strong>. But if the community reports you as a bot,
+          you have <strong>60 seconds</strong> to verify live with a human operator
+          that there's a real person behind the account. No name asked. No face stored.
+        </p>
+        <button id="trigger-alert" class="btn-danger-full">⚠ Try it: simulate bot report</button>
+      </div>
+
+      <!-- Trends -->
+      <div class="panel">
+        <h3>Trends for you</h3>
+        <div class="trend">
+          <small>Trending in Technology</small>
+          <strong>#HumanVerification</strong>
+          <small>320K posts</small>
+        </div>
+        <div class="trend">
+          <small>Technology · Trending</small>
+          <strong>Anti-Bot Protocol</strong>
+          <small>145K posts</small>
+        </div>
+        <div class="trend">
+          <small>Trending</small>
+          <strong>#AnonymousButHuman</strong>
+          <small>98K posts</small>
+        </div>
+        <div class="trend">
+          <small>Politics · Trending</small>
+          <strong>Elon Musk</strong>
+          <small>1.2M posts</small>
+        </div>
+        <div class="trend-more">Show more</div>
+      </div>
+
+      <!-- Who to follow -->
+      <div class="panel">
+        <h3>Who to follow</h3>
+        <div class="suggest">
+          <div class="avatar small grad-elon">E</div>
+          <div class="suggest-info"><strong>Elon Musk</strong><span>@elonmusk</span></div>
+          <button class="btn-follow">Follow</button>
+        </div>
+        <div class="suggest">
+          <div class="avatar small grad-4">X</div>
+          <div class="suggest-info"><strong>Safety</strong><span>@Safety</span></div>
+          <button class="btn-follow">Follow</button>
+        </div>
+      </div>
+
+      <footer class="x-footer">
+        Terms · Privacy · Cookies · Accessibility · More · © 2026 X Corp.
+      </footer>
+    </aside>
+
+  </div>
+</section>
+
+<!-- ============================================= -->
+<!-- SCREEN 2: VERIFICATION ALERT (native modal)    -->
+<!-- ============================================= -->
+<section id="screen-alert" class="screen">
+  <div class="modal-backdrop">
+    <div class="modal alert-modal">
+      <button class="modal-close" disabled title="You can't dismiss this">✕</button>
+
+      <div class="alert-icon-wrap">
+        <div class="alert-icon-ring"></div>
+        <div class="alert-icon">⚠</div>
+      </div>
+
+      <h1 class="modal-title">Human verification required</h1>
+
+      <p class="modal-lead">
+        The community has reported your account as a possible <strong>bot</strong>.
+      </p>
+
+      <div class="modal-info">
+        <div class="info-row">
+          <span class="info-ico">🎭</span>
+          <div>
+            <strong>You stay anonymous</strong>
+            <p>We won't ask for your name, email, ID, or any personal data.</p>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-ico">🎥</span>
+          <div>
+            <strong>Live video call</strong>
+            <p>A human operator will verify in 60 seconds that there's a real person behind the account.</p>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-ico">🗑</span>
+          <div>
+            <strong>Nothing is stored</strong>
+            <p>Not your face, not the audio, not the video. Ephemeral verification.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-countdown">
+        <div class="countdown-label">Time left to start verification</div>
+        <div class="countdown-timer" id="alert-timer">01:00</div>
+      </div>
+
+      <button id="start-verification" class="btn-x-primary">
+        🎥 Start video call now
+      </button>
+
+      <p class="modal-foot">
+        If you don't start verification in time, your account will be <strong>suspended</strong>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================= -->
+<!-- SCREEN 3: VIDEO CALL                           -->
+<!-- ============================================= -->
+<section id="screen-call" class="screen">
+  <div class="call-wrap">
+
+    <header class="call-topbar">
+      <div class="call-brand">
+        <span class="x-mini">𝕏</span>
+        <span>Human Verification</span>
+      </div>
+      <div class="call-status">
+        <span class="live-dot"></span>
+        LIVE
+      </div>
+      <div class="call-timer" id="call-timer">00:60</div>
+    </header>
+
+    <div class="call-grid">
+      <!-- User -->
+      <div class="video-panel user-panel">
+        <video id="user-video" autoplay playsinline muted></video>
+        <div class="video-label">
+          <span class="label-dot"></span>
+          YOU · anonymous
+        </div>
+        <div class="video-overlay" id="user-overlay">
+          <div class="waiting">
+            <div class="spinner"></div>
+            <div>Requesting camera access...</div>
+            <small>Video is not recorded or stored.</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Operator -->
+      <div class="video-panel operator-panel">
+        <div class="operator-avatar">
+          <div class="operator-pulse"></div>
+          <div class="operator-face">
+            <div class="eye left"></div>
+            <div class="eye right"></div>
+            <div class="mouth"></div>
+          </div>
+        </div>
+        <div class="video-label operator">
+          <span class="label-dot human"></span>
+          OPERATOR #4721 · verified human
+        </div>
+        <div class="operator-speech" id="operator-speech">
+          Hi. I'm a human operator. This will take less than a minute.
+        </div>
+      </div>
+    </div>
+
+    <div class="challenge-panel">
+      <div class="challenge-head">
+        <span class="challenge-label">🎯 Operator's challenge</span>
+        <span class="challenge-progress" id="challenge-progress">0 / 2</span>
+      </div>
+      <div class="challenge-text" id="challenge-text">
+        Waiting for instructions from the operator...
+      </div>
+      <div class="challenge-actions">
+        <button id="btn-completed" class="btn-success" disabled>✓ I completed the challenge</button>
+        <button id="btn-skip" class="btn-ghost" disabled>⟳ Request another</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================= -->
+<!-- SCREEN 4: RESULT                               -->
+<!-- ============================================= -->
+<section id="screen-result" class="screen">
+  <div class="modal-backdrop">
+    <div class="modal result-modal" id="result-box">
+      <div class="result-icon" id="result-icon">✓</div>
+      <h1 id="result-title">Verification complete</h1>
+      <p id="result-text">
+        We've confirmed there's a human behind this account. We didn't save your face,
+        your name, or any personal data. Your anonymity is intact.
+      </p>
+      <button id="btn-return" class="btn-x-primary">Back to X</button>
+    </div>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
